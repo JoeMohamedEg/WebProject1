@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Products</title>
+   <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+   <link rel="stylesheet" href="common.css">
+  <link rel="stylesheet" href="products.css">
+</head>
+
+<body>
+    <header>
+        <h2>Candle Store</h2>
+        <nav>
+            <a href="products.html">Products</a>
+        </nav>
+    </header>
+    <main>
+        <h1>Our Candles</h1>
+        <div class="info">
+            <input type="text" id="search" placeholder="search">
+            <select id="category">
+                <option value="all">ALL</option>
+            </select>
+            <select id="sort">
+                <option value="none"> sort by</option>
+                <option value="low"> Price :from low to high</option>
+                <option value="high">Price : from high to low</option>
+            </select>
+        </div>
+        <div id="products"></div>
+        
+    </main>
+    <footer>
+        <p>Candle Shop &copy;2026</p>
+    </footer>
+    <script src="products.js"></script>
+</body>
+</html> 
