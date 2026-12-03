@@ -1,0 +1,134 @@
+:root {
+  color-scheme: light;
+
+  --primary-bg: #FBF6F0;
+  --secondary-bg: #EED9C4;
+  --surface: #FFFFFF;
+
+  --text: #4A2818;
+  --brown: #6E3511;
+  --white: #FFFFFF;
+  --button-brown: #8F4A1C;
+  --button-brown-hover: #773B13;
+
+  --sidebar-bg: #4A2818;
+  --sidebar-text: #EED9C4;
+
+  --border-color: #D9B99B;
+  --input-border: #A98562;
+  --focus-ring: rgba(168, 95, 42, 0.25);
+
+  --error-text: #8A1C1C;
+  --error-bg: #FBEAEA;
+  --error-border: #E5B4B4;
+  --success-text: #1F5C2A;
+  --success-bg: #E3F1E4;
+  --warning-text: #7A4B00;
+  --warning-bg: #FFF1D6;
+
+  --font-body: 'Roboto', system-ui, -apple-system, 'Segoe UI', sans-serif;
+}
+
+[data-theme="dark"] {
+  color-scheme: dark;
+
+  --primary-bg: #1A1310;
+  --secondary-bg: #33261E;
+  --surface: #251B16;
+
+  --text: #F1E4D6;
+  --brown: #E0B48A;
+  --button-brown: #A85A24;
+  --button-brown-hover: #C46F34;
+
+  --sidebar-bg: #120D0A;
+
+  --border-color: #4A392E;
+  --input-border: #6B5444;
+  --focus-ring: rgba(224, 180, 138, 0.35);
+
+  --error-text: #F2B8B8;
+  --error-bg: #3A1F1F;
+  --error-border: #6B3535;
+  --success-text: #A6DDB0;
+  --success-bg: #1F3524;
+  --warning-text: #F2D08A;
+  --warning-bg: #3B2F16;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  min-height: 100dvh;
+  background: var(--primary-bg);
+  color: var(--text);
+  font-family: var(--font-body);
+}
+
+.btn {
+  padding: .55rem 1rem;
+  font: inherit;
+  font-size: .9rem;
+  font-weight: 600;
+  color: var(--white);
+  background: var(--button-brown);
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background .2s;
+}
+
+.btn:hover {
+  background: var(--button-brown-hover);
+}
+
+.btn:disabled {
+  opacity: .6;
+  cursor: wait;
+}
+
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: .35rem;
+}
+
+.field label {
+  font-size: .9rem;
+  font-weight: 600;
+}
+
+.form-error {
+  padding: .6rem .75rem;
+  font-size: .9rem;
+  color: var(--error-text);
+  background: var(--error-bg);
+  border: 1px solid var(--error-border);
+  border-radius: 8px;
+}
+
+.theme-toggle {
+  position: fixed;
+  right: 1rem;
+  bottom: 1rem;
+  z-index: 10;
+  width: 44px;
+  height: 44px;
+  font-size: 1.25rem;
+  line-height: 1;
+  color: var(--text);
+  background: var(--surface);
+  border: 1px solid var(--border-color);
+  border-radius: 50%;
+  box-shadow: 0 4px 12px rgba(74, 40, 24, 0.2);
+  cursor: pointer;
+  transition: background .2s;
+}
+
+.theme-toggle:hover {
+  background: var(--secondary-bg);
+}
