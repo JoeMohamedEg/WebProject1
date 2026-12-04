@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="See candle scent notes, burn time, wax blend, and availability.">
+    <title>Candle Details | Glow & Glow Candle Store</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Lora:wght@600;700&family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+    <link rel="stylesheet" href="css/common.css">
+    <link rel="stylesheet" href="css/productDetails.css">
+</head>
+<body>
+    <div class="page-loader active" id="pageLoader" aria-hidden="true">
+        <div class="loader-spinner"></div>
+        <p>Loading product...</p>
+    </div>
+
+    <header class="site-header" id="siteHeader">
+        <div class="container navbar">
+            <a href="product.html" class="brand-logo">
+                <span class="brand-icon" aria-hidden="true">
+                    <i class="fa-solid fa-fire-flame-curved"></i>
+                </span>
+                <span class="brand-text">
+                    <span class="brand-name">Glow &amp; Glow</span>
+                    <span class="brand-subtitle">Candle Store</span>
+                </span>
+            </a>
+
+            <button type="button" class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Toggle navigation menu">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+
+            <ul class="nav-links" id="navLinks">
+                <li><a href="product.html">Home</a></li>
+                <li><a href="product.html" class="active">Products</a></li>
+                <li><a href="index.html#about">About</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+
+            <div class="nav-actions">
+                <form class="nav-search" id="headerSearchForm" role="search">
+                    <input type="text" id="headerSearchInput" placeholder="Search candles..." aria-label="Search candles">
+                    <button type="submit" aria-label="Submit search">
+                        <i class="fa-solid fa-magnifying-glass"></i>
+                    </button>
+                </form>
+                <button type="button" class="icon-btn" id="themeToggleBtn" aria-label="Switch to dark mode" title="Switch to dark mode">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+                    </svg>
+                </button>
+                <a href="login.html" class="icon-btn" aria-label="Account">
+                    <i class="fa-regular fa-user"></i>
+                </a>
+                <a href="cart.html" class="icon-btn" aria-label="Shopping cart">
+                    <i class="fa-solid fa-cart-shopping"></i>
+                    <span class="cart-badge" id="cartCountBadge">0</span>
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <main class="container">
+        <nav class="breadcrumb" aria-label="Breadcrumb">
+            <a href="product.html">Home</a>
+            <span aria-hidden="true">/</span>
+            <a href="product.html">Products</a>
+            <span aria-hidden="true">/</span>
+            <span class="current" id="breadcrumbProductName">Candle Details</span>
+        </nav>
+
+        <section class="detail-card" id="productDetailContainer"></section>
+        <p class="catalog-error" id="productLoadError" role="alert" hidden></p>
+
+        <section class="not-found-box" id="notFoundBox" hidden>
+            <i class="fa-solid fa-fire-extinguisher"></i>
+            <h2>Candle Not Found</h2>
+            <p>We could not find the candle you requested. It may have been removed or the link is incomplete.</p>
+            <a href="product.html" class="btn-primary">Browse All Candles</a>
+        </section>
+
+        <section class="related-section">
+            <div class="section-heading">
+                <h2>You May Also Like</h2>
+            </div>
+            <div class="related-grid" id="relatedGrid"></div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="product.html" class="brand-logo">
+                        <span class="brand-icon" aria-hidden="true">
+                            <i class="fa-solid fa-fire-flame-curved"></i>
+                        </span>
+                        <span class="brand-text">
+                            <span class="brand-name">Glow &amp; Glow</span>
+                            <span class="brand-subtitle">Candle Store</span>
+                        </span>
+                    </a>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Quick Links</h4>
+                    <ul class="footer-links">
+                        <li><a href="product.html">Home</a></li>
+                        <li><a href="product.html">Products</a></li>
+                        <li><a href="index.html#about">About</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Contact Us</h4>
+                    <ul class="footer-links">
+                        <li class="footer-contact-item">
+                            <i class="fa-regular fa-envelope"></i>
+                            <a href="mailto:hello@glowandglow.com">hello@glowandglow.com</a>
+                        </li>
+                        <li class="footer-contact-item">
+                            <i class="fa-brands fa-whatsapp"></i>
+                            <a href="https://wa.me/201114576810" target="_blank" rel="noopener noreferrer">+201114576810</a>
+                        </li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Follow Us</h4>
+                    <div class="social-links">
+                        <a href="https://www.facebook.com/ProjectEngineFCDS/?locale=ar_AR" target="_blank" rel="noopener noreferrer" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+                        <a href="https://www.instagram.com/joemo.q8/" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                        <a href="https://www.pinterest.com/yelbahgy/" target="_blank" rel="noopener noreferrer" aria-label="Pinterest"><i class="fa-brands fa-pinterest-p"></i></a>
+                        <a href="https://wa.me/201114576810" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                &copy; <span id="currentYear">2026</span> Glow &amp; Glow. All rights reserved.
+            </div>
+        </div>
+    </footer>
+
+    <button type="button" class="back-to-top" id="backToTopBtn" aria-label="Back to top">
+        <i class="fa-solid fa-arrow-up"></i>
+    </button>
+
+    <div class="toast-message" id="toastMessage" role="status" aria-live="polite"></div>
+
+    <script src="js/data.js"></script>
+    <script src="js/common.js"></script>
+    <script src="js/productDetails.js"></script>
+</body>
+</html>

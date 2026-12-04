@@ -1,0 +1,70 @@
+{
+  "users": [
+    {
+      "id": "1",
+      "name": "Admin",
+      "email": "admin@example.com",
+      "password": "123456",
+      "role": "admin"
+    },
+    {
+      "name": "mohamed",
+      "email": "mo@yahoo.com",
+      "password": "12345678",
+      "id": "vhrqzyfxmwI"
+    }
+  ],
+  "candles": [
+    {
+      "id": "1",
+      "name": "Vanilla Bean Jar",
+      "sku": "CND-1001",
+      "scent": "Vanilla",
+      "category": "Pillar",
+      "price": 18,
+      "stock": 0,
+      "image": "images/vanilla-dream.jpg"
+    },
+    {
+      "id": "2",
+      "name": "Lavender Calm",
+      "sku": "CND-1002",
+      "scent": "Lavender",
+      "category": "Scented",
+      "price": 22,
+      "stock": 11,
+      "image": "images/lavender-calm.jpg"
+    },
+    {
+      "id": "3",
+      "name": "Sandalwood Pillar",
+      "sku": "CND-1003",
+      "scent": "Sandalwood",
+      "category": "Pillar",
+      "price": 26.5,
+      "stock": 0,
+      "image": "images/amber-woods.jpg"
+    },
+    {
+      "id": "4",
+      "name": "Cinnamon Spice Tin",
+      "sku": "CND-1004",
+      "scent": "Cinnamon",
+      "category": "Soy",
+      "price": 15,
+      "stock": 112,
+      "image": "images/cinnamon-warmth.jpg"
+    },
+    {
+      "id": "5",
+      "name": "Holiday Gift Set (3)",
+      "sku": "CND-1005",
+      "scent": "Mixed",
+      "category": "Gift sets",
+      "price": 45,
+      "stock": 5,
+      "image": "images/rose-bliss.jpg"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}

@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/global.css">
+  <link rel="stylesheet" href="css/dashboard.css">
+  <title>Candles</title>
+  <script src="js/theme.js"></script>
+</head>
+
+<body>
+  <div class="layout">
+
+    <aside class="sidebar">
+      <div class="logo">Candle Admin</div>
+      <nav class="nav">
+        <a href="product.html">View storefront</a>
+        <a href="dashboard.html" class="active">Candles</a>
+      </nav>
+    </aside>
+
+    <div class="main">
+      <header class="topbar">
+        <h1>Candles</h1>
+        <div class="user">
+          <div class="avatar" id="user-avatar"></div>
+          <span id="user-email"></span>
+          <button class="logout" id="logout-btn" type="button">Log out</button>
+        </div>
+      </header>
+
+      <main class="content">
+        <p id="page-error" class="form-error" role="alert" hidden></p>
+
+        <section class="stats">
+          <div class="card">
+            <div class="stat-label">Total candles</div>
+            <div class="stat-value" id="stat-total">0</div>
+          </div>
+          <div class="card">
+            <div class="stat-label">In stock</div>
+            <div class="stat-value" id="stat-in">0</div>
+          </div>
+          <div class="card">
+            <div class="stat-label">Low stock</div>
+            <div class="stat-value" id="stat-low">0</div>
+          </div>
+          <div class="card">
+            <div class="stat-label">Out of stock</div>
+            <div class="stat-value" id="stat-out">0</div>
+          </div>
+        </section>
+
+        <section class="card">
+          <div class="toolbar">
+            <h2>All candles</h2>
+            <div class="toolbar-actions">
+              <input class="search" id="search-input" type="search" placeholder="Search candles..."
+                aria-label="Search candles">
+              <select id="category-filter" aria-label="Filter by category">
+                <option value="">All categories</option>
+              </select>
+              <button class="btn" id="add-btn" type="button">+ Add candle</button>
+            </div>
+          </div>
+
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th data-sort="name" aria-sort="none"><button class="sort-btn" type="button">Candle <span
+                        class="sort-arrow" aria-hidden="true"></span></button></th>
+                  <th data-sort="scent" aria-sort="none"><button class="sort-btn" type="button">Scent <span
+                        class="sort-arrow" aria-hidden="true"></span></button></th>
+                  <th data-sort="category" aria-sort="none"><button class="sort-btn" type="button">Category <span
+                        class="sort-arrow" aria-hidden="true"></span></button></th>
+                  <th data-sort="price" aria-sort="none"><button class="sort-btn" type="button">Price <span
+                        class="sort-arrow" aria-hidden="true"></span></button></th>
+                  <th data-sort="stock" aria-sort="none"><button class="sort-btn" type="button">Stock <span
+                        class="sort-arrow" aria-hidden="true"></span></button></th>
+                  <th>Status</th>
+                  <th>Actions</th>
+                </tr>
+              </thead>
+              <tbody id="candle-body"></tbody>
+            </table>
+          </div>
+          <p id="empty-row" class="empty" hidden>No candles found.</p>
+        </section>
+      </main>
+    </div>
+  </div>
+
+  <dialog id="candle-dialog">
+    <h2 id="dialog-title">Add candle</h2>
+    <form id="candle-form" class="dialog-form">
+      <input type="hidden" name="id" id="candle-id">
+
+      <div class="field">
+        <label for="candle-name">Name</label>
+        <input id="candle-name" name="name" type="text" required>
+      </div>
+
+      <div class="dialog-row">
+        <div class="field">
+          <label for="candle-scent">Scent</label>
+          <input id="candle-scent" name="scent" type="text" required>
+        </div>
+        <div class="field">
+          <label for="candle-category">Category</label>
+          <select id="candle-category" name="category" required></select>
+        </div>
+      </div>
+
+      <div class="dialog-row">
+        <div class="field">
+          <label for="candle-price">Price (EGP)</label>
+          <input id="candle-price" name="price" type="number" min="0" step="0.01" required>
+        </div>
+        <div class="field">
+          <label for="candle-stock">Stock</label>
+          <input id="candle-stock" name="stock" type="number" min="0" step="1" required>
+        </div>
+      </div>
+
+      <p id="dialog-error" class="form-error" role="alert" hidden></p>
+
+      <div class="dialog-actions">
+        <button class="action" id="cancel-btn" type="button">Cancel</button>
+        <button class="btn" id="save-btn" type="submit">Save</button>
+      </div>
+    </form>
+  </dialog>
+
+  <script type="module" src="js/dashboard.js"></script>
+</body>
+
+</html>
