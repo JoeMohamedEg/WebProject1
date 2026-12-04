@@ -1,0 +1,14 @@
+ body{
+    font-family: 'Roboto', sans-serif;
+       margin:0; 
+    } 
+ :root {
+    --primary-bg: #FBF6F0;
+    --secondary-bg: #EED9C4;
+
+    --primary-brown: #4A2818;
+    --button-brown: #A85F2A;
+    --brown:#6E3511;
+    --white: #FFFFFF;
+    --border-color: #D9B99B;
+}   
