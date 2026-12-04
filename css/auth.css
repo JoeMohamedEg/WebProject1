@@ -1,0 +1,104 @@
+body {
+  background: linear-gradient(90deg, var(--primary-bg) 0%, var(--secondary-bg) 100%);
+  display: grid;
+  place-items: center;
+  padding: 1rem;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.box {
+  width: 100%;
+  max-width: 380px;
+  background: var(--surface);
+  border: 1px solid var(--border-color);
+  border-radius: 12px;
+  padding: 2rem;
+  box-shadow: 0 8px 24px rgba(74, 40, 24, 0.12);
+}
+
+h2 {
+  font-size: 1.5rem;
+  margin-bottom: 1.5rem;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="password"] {
+  width: 100%;
+  padding: .75rem;
+  font: inherit;
+  color: inherit;
+  background: var(--surface);
+  border: 1px solid var(--input-border);
+  border-radius: 8px;
+  transition: border-color .2s, box-shadow .2s;
+}
+
+input[type="text"]:focus,
+input[type="email"]:focus,
+input[type="password"]:focus {
+  outline: none;
+  border-color: var(--brown);
+  box-shadow: 0 0 0 3px var(--focus-ring);
+}
+
+.remember {
+  display: flex;
+  align-items: center;
+  gap: .5rem;
+}
+
+.remember input {
+  accent-color: var(--button-brown);
+}
+
+.submit {
+  width: 100%;
+  padding: .8rem;
+  font: inherit;
+  font-weight: 600;
+  color: var(--white);
+  background: var(--button-brown);
+  border: 1px solid var(--button-brown);
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background .2s, transform .1s;
+}
+
+.submit:hover {
+  background: var(--button-brown-hover);
+}
+
+.submit:active {
+  transform: translateY(1px);
+}
+
+.submit:focus-visible {
+  outline: 3px solid var(--brown);
+  outline-offset: 2px;
+}
+
+.submit:disabled {
+  opacity: .6;
+  cursor: wait;
+}
+
+.links {
+  margin-top: 1.25rem;
+  display: flex;
+  justify-content: space-between;
+  font-size: .9rem;
+}
+
+.links.single {
+  justify-content: center;
+}
+
+.links a {
+  color: var(--brown);
+}

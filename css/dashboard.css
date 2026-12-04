@@ -1,0 +1,379 @@
+.layout {
+  display: grid;
+  grid-template-columns: 240px 1fr;
+  min-height: 100dvh;
+}
+
+.sidebar {
+  background: var(--sidebar-bg);
+  color: var(--white);
+  padding: 1.5rem 1rem;
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+.logo {
+  font-size: 1.25rem;
+  font-weight: 700;
+  padding: 0 .75rem;
+}
+
+.nav {
+  display: flex;
+  flex-direction: column;
+  gap: .25rem;
+}
+
+.nav a {
+  color: var(--sidebar-text);
+  text-decoration: none;
+  padding: .7rem .75rem;
+  border-radius: 8px;
+  transition: background .2s;
+}
+
+.nav a:hover {
+  background: rgba(255, 255, 255, 0.08);
+}
+
+.nav a.active {
+  background: var(--button-brown);
+  color: var(--white);
+}
+
+.main {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}
+
+.topbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 2rem;
+  background: var(--surface);
+  border-bottom: 1px solid var(--border-color);
+}
+
+.topbar h1 {
+  font-size: 1.4rem;
+}
+
+.user {
+  display: flex;
+  align-items: center;
+  gap: .75rem;
+  font-size: .9rem;
+}
+
+.avatar {
+  width: 36px;
+  height: 36px;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  background: var(--secondary-bg);
+  font-weight: 700;
+}
+
+.logout {
+  padding: .45rem .9rem;
+  font: inherit;
+  font-size: .9rem;
+  color: var(--white);
+  background: var(--button-brown);
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background .2s;
+}
+
+.logout:hover {
+  background: var(--button-brown-hover);
+}
+
+.content {
+  padding: 2rem;
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+.stats {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 1rem;
+}
+
+.card {
+  background: var(--surface);
+  border: 1px solid var(--border-color);
+  border-radius: 12px;
+  padding: 1.25rem;
+  box-shadow: 0 4px 12px rgba(74, 40, 24, 0.06);
+}
+
+.stat-label {
+  font-size: .85rem;
+  color: var(--brown);
+}
+
+.stat-value {
+  margin-top: .4rem;
+  font-size: 1.8rem;
+  font-weight: 700;
+}
+
+.card h2 {
+  font-size: 1.1rem;
+  margin-bottom: 1rem;
+}
+
+.table-wrap {
+  overflow-x: auto;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: .95rem;
+}
+
+th,
+td {
+  text-align: left;
+  padding: .75rem;
+  border-bottom: 1px solid var(--secondary-bg);
+  white-space: nowrap;
+}
+
+th {
+  font-size: .8rem;
+  text-transform: uppercase;
+  letter-spacing: .04em;
+  color: var(--brown);
+}
+
+.badge {
+  display: inline-block;
+  padding: .2rem .6rem;
+  font-size: .8rem;
+  font-weight: 600;
+  border-radius: 999px;
+}
+
+@media (max-width: 768px) {
+  .layout {
+    grid-template-columns: 1fr;
+  }
+
+  .sidebar {
+    flex-direction: row;
+    align-items: center;
+    gap: 1rem;
+    padding: 1rem;
+    overflow-x: auto;
+  }
+
+  .nav {
+    flex-direction: row;
+  }
+
+  .topbar,
+  .content {
+    padding: 1rem;
+  }
+}
+
+.toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+  margin-bottom: 1rem;
+}
+
+.toolbar h2 {
+  margin-bottom: 0;
+}
+
+.toolbar-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .5rem;
+}
+
+.search,
+.toolbar select {
+  padding: .55rem .75rem;
+  font: inherit;
+  font-size: .9rem;
+  color: inherit;
+  background: var(--surface);
+  border: 1px solid var(--input-border);
+  border-radius: 8px;
+}
+
+.search:focus,
+.toolbar select:focus {
+  outline: none;
+  border-color: var(--brown);
+  box-shadow: 0 0 0 3px var(--focus-ring);
+}
+
+.product {
+  display: flex;
+  align-items: center;
+  gap: .75rem;
+}
+
+.thumb {
+  width: 40px;
+  height: 40px;
+  display: grid;
+  place-items: center;
+  border-radius: 8px;
+  background: var(--secondary-bg);
+  font-weight: 700;
+  color: var(--brown);
+}
+
+.product-name {
+  font-weight: 600;
+}
+
+.product-sku {
+  font-size: .8rem;
+  color: var(--brown);
+}
+
+.badge.in-stock {
+  background: var(--success-bg);
+  color: var(--success-text);
+}
+
+.badge.low {
+  background: var(--warning-bg);
+  color: var(--warning-text);
+}
+
+.badge.out {
+  background: var(--error-bg);
+  color: var(--error-text);
+}
+
+.action {
+  padding: .35rem .7rem;
+  font: inherit;
+  font-size: .85rem;
+  color: var(--brown);
+  background: transparent;
+  border: 1px solid var(--border-color);
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background .2s;
+}
+
+.action:hover {
+  background: var(--primary-bg);
+}
+
+.action.danger {
+  color: var(--error-text);
+  border-color: var(--error-border);
+}
+
+.action.danger:hover {
+  background: var(--error-bg);
+}
+
+dialog {
+  margin: auto;
+  width: min(420px, calc(100% - 2rem));
+  padding: 1.5rem;
+  color: var(--text);
+  background: var(--surface);
+  border: 1px solid var(--border-color);
+  border-radius: 12px;
+  box-shadow: 0 16px 40px rgba(74, 40, 24, 0.25);
+}
+
+dialog::backdrop {
+  background: rgba(74, 40, 24, 0.4);
+}
+
+dialog h2 {
+  margin-bottom: 1rem;
+}
+
+.dialog-form {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.dialog-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1rem;
+}
+
+.field input,
+.field select {
+  width: 100%;
+  padding: .65rem .75rem;
+  font: inherit;
+  color: inherit;
+  background: var(--surface);
+  border: 1px solid var(--input-border);
+  border-radius: 8px;
+}
+
+.field input:focus,
+.field select:focus {
+  outline: none;
+  border-color: var(--brown);
+  box-shadow: 0 0 0 3px var(--focus-ring);
+}
+
+.dialog-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: .5rem;
+}
+
+.empty {
+  text-align: center;
+  color: var(--brown);
+  padding: 2rem 0;
+}
+
+.sort-btn {
+  padding: 0;
+  font: inherit;
+  color: inherit;
+  text-transform: inherit;
+  letter-spacing: inherit;
+  background: none;
+  border: none;
+  cursor: pointer;
+}
+
+.sort-btn:hover {
+  text-decoration: underline;
+}
+
+.sort-btn:focus-visible {
+  outline: 2px solid var(--button-brown);
+  outline-offset: 2px;
+  border-radius: 4px;
+}
+
+.sort-arrow {
+  display: inline-block;
+  min-width: 1em;
+  font-size: .75em;
+}
